@@ -1,208 +1,272 @@
-# Text and photos of the home page (movonestremovals.com).
-# Edited in Pages CMS (app.pagescms.org). Jekyll builds index.html from this file.
 hero:
   badge: Nationwide UK removals
   title: Man and van & house removals
   title_highlight: across the UK
-  text: Tell us what you are moving and where to. Get a clear, free quote fast, then book with one simple call or message.
+  text: >-
+    Tell us what you are moving and where to. Get a clear, free quote fast, then
+    book with one simple call or message.
   points:
-  - Free, no-obligation quote
-  - Clear, itemised price
-  - Local and long distance
+    - Free, no-obligation quote
+    - Clear, itemised price
+    - Local and long distance
 services:
   kicker: Services
   title: Moving help for every job, big or small
-  text: From a single sofa to a full house or office, choose the service that fits and get a quote in minutes.
+  text: >-
+    From a single sofa to a full house or office, choose the service that fits
+    and get a quote in minutes.
   items:
-  - title: Man and van
-    text: Flexible help for small and medium moves. A van and a driver to load, drive and unload, from a few items to a flat.
-    icon: van
-    link: man-and-van/
-  - title: House removals
-    text: Full house moves, loaded carefully and delivered to your new home, locally or across the UK.
-    icon: house
-    link: house-removals/
-  - title: Office and commercial moves
-    text: Move desks, storage, IT equipment and stock with minimum downtime for your business.
-    icon: office
-    link: office-removals/
-  - title: Furniture and single-item delivery
-    text: Bought or sold something big? We collect and deliver sofas, wardrobes, beds, appliances and more.
-    icon: sofa
-    link: furniture-delivery/
-  - title: Packing help
-    text: Ask us to help pack up your belongings so that everything arrives in one piece.
-    icon: box
-    link: house-removals/
-  - title: Student and flat moves
-    text: Affordable moves for term time, flat shares and first homes, with short notice options where available.
-    icon: student
-    link: man-and-van/
+    - title: Man and van
+      text: >-
+        Flexible help for small and medium moves. A van and a driver to load,
+        drive and unload, from a few items to a flat.
+      icon: van
+      link: man-and-van/
+    - title: House removals
+      text: >-
+        Full house moves, loaded carefully and delivered to your new home,
+        locally or across the UK.
+      icon: house
+      link: house-removals/
+    - title: Office and commercial moves
+      text: >-
+        Move desks, storage, IT equipment and stock with minimum downtime for
+        your business.
+      icon: office
+      link: office-removals/
+    - title: Furniture and single-item delivery
+      text: >-
+        Bought or sold something big? We collect and deliver sofas, wardrobes,
+        beds, appliances and more.
+      icon: sofa
+      link: furniture-delivery/
+    - title: Packing help
+      text: >-
+        Ask us to help pack up your belongings so that everything arrives in one
+        piece.
+      icon: box
+      link: house-removals/
+    - title: Student and flat moves
+      text: >-
+        Affordable moves for term time, flat shares and first homes, with short
+        notice options where available.
+      icon: student
+      link: man-and-van/
 levels:
   kicker: Choose your service
-  title: 'Basic, Premium, Platinum or Clearance: you decide what you need'
-  text: Move with as much or as little help as you like, or book a clearance to get rid of what you no longer need. You can also add a clearance to any move.
+  title: "Basic, Premium, Platinum or Clearance: you decide what you need"
+  text: >-
+    Move with as much or as little help as you like, or book a clearance to get
+    rid of what you no longer need. You can also add a clearance to any move.
   basic:
     title: Basic
-    text: Van and driver. You pack, carry and load your items, we drive them to the new address and you unload. A simple, budget-friendly option for smaller moves.
+    text: >-
+      Van and driver. You pack, carry and load your items, we drive them to the
+      new address and you unload. A simple, budget-friendly option for smaller
+      moves.
     points:
-    - Van and driver
-    - You handle the loading and carrying
-    - Good for a few items or when you have helpers
+      - Van and driver
+      - You handle the loading and carrying
+      - Good for a few items or when you have helpers
     button: Get a Basic quote
   premium:
     title: Premium · Full service
-    text: We do it all. Our crew dismantles your furniture, carries everything out, loads the van, drives, unloads and carries it all in at the other end.
+    text: >-
+      We do it all. Our crew dismantles your furniture, carries everything out,
+      loads the van, drives, unloads and carries it all in at the other end.
     points:
-    - Furniture dismantling
-    - Crew carries everything out and in
-    - Best for whole-house and heavy-furniture moves
+      - Furniture dismantling
+      - Crew carries everything out and in
+      - Best for whole-house and heavy-furniture moves
     button: Get a Premium quote
   platinum:
     title: Platinum · Packing included
-    text: Everything in Premium, plus we pack for you. Boxes, wardrobe boxes, packing material and bubble wrap are all included.
+    text: >-
+      Everything in Premium, plus we pack for you. Boxes, wardrobe boxes,
+      packing material and bubble wrap are all included.
     points:
-    - We supply boxes and wardrobe boxes
-    - Careful packing of your belongings
-    - Packing material and bubble wrap included
+      - We supply boxes and wardrobe boxes
+      - Careful packing of your belongings
+      - Packing material and bubble wrap included
     button: Get a Platinum quote
   clearance:
     title: Clearance · Removal & Disposal
-    text: We collect and remove unwanted furniture and household items, taking care of the lifting, loading and disposal.
+    text: >-
+      We collect and remove unwanted furniture and household items, taking care
+      of the lifting, loading and disposal.
     points:
-    - Lifting, loading and disposal handled for you
-    - Book on its own or add it to a move
-    - Send a list and photos for an accurate quote
+      - Lifting, loading and disposal handled for you
+      - Book on its own or add it to a move
+      - Send a list and photos for an accurate quote
     button: Get a Clearance quote
 how:
   kicker: How it works
   title: Three simple steps to a stress-free move
   text: No long forms, no waiting around.
   steps:
-  - title: Tell us what you are moving
-    text: Pick-up and drop-off locations, the size of the move and your preferred date. Use the form, call or WhatsApp.
-  - title: Get your quote
-    text: We send a clear price with no surprises, based on the details you gave us.
-  - title: We move you
-    text: We turn up on the agreed day, load carefully, drive and unload at the other end.
+    - title: Tell us what you are moving
+      text: >-
+        Pick-up and drop-off locations, the size of the move and your preferred
+        date. Use the form, call or WhatsApp.
+    - title: Get your quote
+      text: >-
+        We send a clear price with no surprises, based on the details you gave
+        us.
+    - title: We move you
+      text: >-
+        We turn up on the agreed day, load carefully, drive and unload at the
+        other end.
 move:
   kicker: What we move
   title: If it fits in a van, we can move it
   text: Not sure about something? Just ask when you request your quote.
   items:
-  - Sofas and armchairs
-  - Beds and mattresses
-  - Wardrobes and drawers
-  - Washing machines and fridges
-  - Boxes and bags
-  - Desks and office furniture
-  - Bikes and sports gear
-  - Garden furniture
-  - Pianos (ask first)
+    - Sofas and armchairs
+    - Beds and mattresses
+    - Wardrobes and drawers
+    - Washing machines and fridges
+    - Boxes and bags
+    - Desks and office furniture
+    - Bikes and sports gear
+    - Garden furniture
+    - Pianos (ask first)
 why:
   kicker: Why choose us
   title: Clear prices, careful handling
   items:
-  - title: Clear quotes
-    text: You know the price before we start. We explain what is included, so there are no nasty surprises on the day.
-    icon: tag
-  - title: Careful handling
-    text: Your furniture and belongings are loaded and secured with care, from the first box to the last.
-    icon: shield
-  - title: Flexible dates
-    text: Weekdays, weekends and short notice moves where available. Tell us what suits you.
-    icon: clock
+    - title: Clear quotes
+      text: >-
+        You know the price before we start. We explain what is included, so
+        there are no nasty surprises on the day.
+      icon: tag
+    - title: Careful handling
+      text: >-
+        Your furniture and belongings are loaded and secured with care, from the
+        first box to the last.
+      icon: shield
+    - title: Flexible dates
+      text: >-
+        Weekdays, weekends and short notice moves where available. Tell us what
+        suits you.
+      icon: clock
 about:
-  kicker: About us
+  kicker: About us test
   title: About Movonest Removals
-  text: ''
-  image: ''
+  text: ""
+  image: ""
 gallery:
   kicker: Our work
   title: Photos from our recent moves
-  text: ''
+  text: ""
   photos: []
 areas:
   kicker: Areas we cover
   title: Moving people all across the UK
-  text: Local, regional and long distance moves. If your town is not listed, ask us. We cover far more than we can fit on this page.
+  text: >-
+    Local, regional and long distance moves. If your town is not listed, ask us.
+    We cover far more than we can fit on this page.
   regions:
-  - name: London and South East
-    towns:
-    - London
-    - Brighton
-    - Reading
-    - Oxford
-    - Canterbury
-    - Southampton
-  - name: South West
-    towns:
-    - Bristol
-    - Bath
-    - Exeter
-    - Plymouth
-    - Bournemouth
-  - name: East of England
-    towns:
-    - Cambridge
-    - Norwich
-    - Ipswich
-    - Luton
-    - Chelmsford
-  - name: Midlands
-    towns:
-    - Birmingham
-    - Coventry
-    - Leicester
-    - Nottingham
-    - Derby
-    - Stoke
-  - name: North West
-    towns:
-    - Manchester
-    - Liverpool
-    - Preston
-    - Chester
-    - Blackpool
-  - name: Yorkshire and North East
-    towns:
-    - Leeds
-    - Sheffield
-    - Hull
-    - York
-    - Newcastle
-    - Sunderland
-  - name: Wales
-    towns:
-    - Cardiff
-    - Swansea
-    - Newport
-    - Wrexham
-  - name: Scotland and Northern Ireland
-    towns:
-    - Glasgow
-    - Edinburgh
-    - Aberdeen
-    - Dundee
-    - Belfast
+    - name: London and South East
+      towns:
+        - London
+        - Brighton
+        - Reading
+        - Oxford
+        - Canterbury
+        - Southampton
+    - name: South West
+      towns:
+        - Bristol
+        - Bath
+        - Exeter
+        - Plymouth
+        - Bournemouth
+    - name: East of England
+      towns:
+        - Cambridge
+        - Norwich
+        - Ipswich
+        - Luton
+        - Chelmsford
+    - name: Midlands
+      towns:
+        - Birmingham
+        - Coventry
+        - Leicester
+        - Nottingham
+        - Derby
+        - Stoke
+    - name: North West
+      towns:
+        - Manchester
+        - Liverpool
+        - Preston
+        - Chester
+        - Blackpool
+    - name: Yorkshire and North East
+      towns:
+        - Leeds
+        - Sheffield
+        - Hull
+        - York
+        - Newcastle
+        - Sunderland
+    - name: Wales
+      towns:
+        - Cardiff
+        - Swansea
+        - Newport
+        - Wrexham
+    - name: Scotland and Northern Ireland
+      towns:
+        - Glasgow
+        - Edinburgh
+        - Aberdeen
+        - Dundee
+        - Belfast
 faq:
   kicker: FAQ
   title: Questions we get asked a lot
   items:
-  - question: How much does a man and van or house removal cost?
-    answer: The price depends on the distance, how much you are moving, access at both ends (stairs, lifts, parking), and the date. Send us the details through the form or call us and we will give you a clear quote.
-  - question: How quickly can I get a quote?
-    answer: Fill in the form, call or message us on WhatsApp with your pick-up and drop-off locations and what you are moving. We will come back to you with a quote as soon as we have the details.
-  - question: Do you cover the whole of the UK?
-    answer: Yes, we arrange moves across the UK. Tell us the pick-up and drop-off locations and we will confirm availability for your route, including longer distance moves.
-  - question: Can you move just a few items or a single piece of furniture?
-    answer: Yes. We can collect and deliver a single item, a few pieces, or a full household. Small loads are quoted according to size and distance.
-  - question: Do you remove unwanted furniture and household items?
-    answer: Yes. Our Clearance service collects and removes unwanted furniture and household items, taking care of the lifting, loading and disposal. You can book it on its own or add it to a move. Send us a list of the items with quantities, and photos if you can, so we can quote accurately.
-  - question: Can you help with packing?
-    answer: 'Yes. Our Platinum service includes packing: we supply boxes and wardrobe boxes, pack your belongings and use packing material and bubble wrap, all included. Choose Platinum in the quote form and tell us roughly how many boxes you expect, or ask us when you request your quote so you know the full price in advance.'
-  - question: What do I need to tell you to get an accurate quote?
-    answer: Both postcodes, the number and size of large items, whether there are stairs or a lift, parking access, and your preferred date. The more you tell us, the more accurate the quote.
+    - question: How much does a man and van or house removal cost?
+      answer: >-
+        The price depends on the distance, how much you are moving, access at
+        both ends (stairs, lifts, parking), and the date. Send us the details
+        through the form or call us and we will give you a clear quote.
+    - question: How quickly can I get a quote?
+      answer: >-
+        Fill in the form, call or message us on WhatsApp with your pick-up and
+        drop-off locations and what you are moving. We will come back to you
+        with a quote as soon as we have the details.
+    - question: Do you cover the whole of the UK?
+      answer: >-
+        Yes, we arrange moves across the UK. Tell us the pick-up and drop-off
+        locations and we will confirm availability for your route, including
+        longer distance moves.
+    - question: Can you move just a few items or a single piece of furniture?
+      answer: >-
+        Yes. We can collect and deliver a single item, a few pieces, or a full
+        household. Small loads are quoted according to size and distance.
+    - question: Do you remove unwanted furniture and household items?
+      answer: >-
+        Yes. Our Clearance service collects and removes unwanted furniture and
+        household items, taking care of the lifting, loading and disposal. You
+        can book it on its own or add it to a move. Send us a list of the items
+        with quantities, and photos if you can, so we can quote accurately.
+    - question: Can you help with packing?
+      answer: >-
+        Yes. Our Platinum service includes packing: we supply boxes and wardrobe
+        boxes, pack your belongings and use packing material and bubble wrap,
+        all included. Choose Platinum in the quote form and tell us roughly how
+        many boxes you expect, or ask us when you request your quote so you know
+        the full price in advance.
+    - question: What do I need to tell you to get an accurate quote?
+      answer: >-
+        Both postcodes, the number and size of large items, whether there are
+        stairs or a lift, parking access, and your preferred date. The more you
+        tell us, the more accurate the quote.
 cta:
   title: Ready to move? Get your free quote today
-  text: Send us the details or call now. We will give you a clear price with no obligation.
+  text: >-
+    Send us the details or call now. We will give you a clear price with no
+    obligation.
