@@ -1,0 +1,405 @@
+# Pages CMS (app.pagescms.org): what the site owner can edit on the home page.
+# Saving in the CMS commits to this repo; GitHub Pages rebuilds the site in about a minute.
+
+media:
+  input: images/uploads
+  output: /images/uploads
+  extensions:
+  - jpg
+  - jpeg
+  - png
+  - webp
+settings:
+  content:
+    merge: true
+content:
+- name: home
+  label: Home page
+  type: file
+  path: _data/home.yml
+  fields:
+  - name: hero
+    label: Top of the page
+    type: object
+    fields:
+    - name: badge
+      label: Small label above the title
+      type: string
+    - name: title
+      label: Main title
+      type: string
+      required: true
+    - name: title_highlight
+      label: End of the title (shown in yellow)
+      type: string
+    - name: text
+      label: Text under the title
+      type: text
+    - name: points
+      label: Ticks under the text
+      type: string
+      list:
+        max: 4
+  - name: services
+    label: Services
+    type: object
+    fields:
+    - name: kicker
+      label: Small label
+      type: string
+    - name: title
+      label: Heading
+      type: string
+    - name: text
+      label: Text under the heading
+      type: text
+    - name: items
+      label: Service cards
+      type: object
+      list:
+        max: 9
+        collapsible:
+          collapsed: true
+          summary: '{index}. {title}'
+      fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: text
+        label: Text
+        type: text
+      - name: icon
+        label: Icon
+        type: select
+        default: box
+        options:
+          values:
+          - value: van
+            label: Van
+          - value: house
+            label: House
+          - value: office
+            label: Office building
+          - value: sofa
+            label: Sofa
+          - value: box
+            label: Box
+          - value: student
+            label: Graduation cap
+          - value: tag
+            label: Price tag
+          - value: shield
+            label: Shield with tick
+          - value: clock
+            label: Clock
+      - name: link
+        label: '"Learn more" goes to'
+        type: select
+        default: '#quote'
+        options:
+          values:
+          - value: man-and-van/
+            label: Man and van page
+          - value: house-removals/
+            label: House removals page
+          - value: office-removals/
+            label: Office removals page
+          - value: furniture-delivery/
+            label: Furniture delivery page
+          - value: contact/
+            label: Contact page
+          - value: '#quote'
+            label: Quote form
+  - name: levels
+    label: Basic / Premium / Platinum / Clearance
+    type: object
+    fields:
+    - name: kicker
+      label: Small label
+      type: string
+    - name: title
+      label: Heading
+      type: string
+    - name: text
+      label: Text under the heading
+      type: text
+    - name: basic
+      label: Basic card
+      type: object
+      fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: text
+        label: Text
+        type: text
+      - name: points
+        label: Bullet points
+        type: string
+        list:
+          max: 6
+      - name: button
+        label: Button text
+        type: string
+        required: true
+    - name: premium
+      label: Premium card
+      type: object
+      fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: text
+        label: Text
+        type: text
+      - name: points
+        label: Bullet points
+        type: string
+        list:
+          max: 6
+      - name: button
+        label: Button text
+        type: string
+        required: true
+    - name: platinum
+      label: Platinum card (dark)
+      type: object
+      fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: text
+        label: Text
+        type: text
+      - name: points
+        label: Bullet points
+        type: string
+        list:
+          max: 6
+      - name: button
+        label: Button text
+        type: string
+        required: true
+    - name: clearance
+      label: Clearance card
+      type: object
+      fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: text
+        label: Text
+        type: text
+      - name: points
+        label: Bullet points
+        type: string
+        list:
+          max: 6
+      - name: button
+        label: Button text
+        type: string
+        required: true
+  - name: how
+    label: How it works
+    type: object
+    fields:
+    - name: kicker
+      label: Small label
+      type: string
+    - name: title
+      label: Heading
+      type: string
+    - name: text
+      label: Text under the heading
+      type: text
+    - name: steps
+      label: Steps
+      type: object
+      list:
+        min: 3
+        max: 3
+      fields:
+      - name: title
+        label: Title
+        type: string
+      - name: text
+        label: Text
+        type: text
+  - name: move
+    label: What we move
+    type: object
+    fields:
+    - name: kicker
+      label: Small label
+      type: string
+    - name: title
+      label: Heading
+      type: string
+    - name: text
+      label: Text under the heading
+      type: text
+    - name: items
+      label: Items (one per box)
+      type: string
+      list: true
+  - name: why
+    label: Why choose us
+    type: object
+    fields:
+    - name: kicker
+      label: Small label
+      type: string
+    - name: title
+      label: Heading
+      type: string
+    - name: items
+      label: Reasons
+      type: object
+      list:
+        max: 6
+      fields:
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: text
+        label: Text
+        type: text
+      - name: icon
+        label: Icon
+        type: select
+        default: shield
+        options:
+          values:
+          - value: tag
+            label: Price tag
+          - value: shield
+            label: Shield with tick
+          - value: clock
+            label: Clock
+          - value: van
+            label: Van
+          - value: house
+            label: House
+          - value: box
+            label: Box
+  - name: about
+    label: About us (with photo)
+    description: Shown after "Why choose us". Leave the text and the photo empty to hide this section.
+    type: object
+    fields:
+    - name: kicker
+      label: Small label
+      type: string
+    - name: title
+      label: Heading
+      type: string
+    - name: text
+      label: Text
+      type: text
+    - name: image
+      label: Photo
+      description: A photo of you, your team or your van. JPG or PNG, ideally under 1 MB.
+      type: image
+  - name: gallery
+    label: Photo gallery
+    description: Shown when it has at least one photo. Visitors can tap a photo to see it full size.
+    type: object
+    fields:
+    - name: kicker
+      label: Small label
+      type: string
+    - name: title
+      label: Heading
+      type: string
+    - name: text
+      label: Text under the heading
+      type: text
+    - name: photos
+      label: Photos
+      type: object
+      list:
+        max: 24
+        collapsible:
+          collapsed: true
+          summary: '{index}. {caption}'
+      fields:
+      - name: image
+        label: Photo
+        description: JPG or PNG, ideally under 1 MB. Landscape photos look best.
+        type: image
+        required: true
+      - name: caption
+        label: Caption (optional)
+        description: One short line, for example "3-bed house move, Leeds to Manchester".
+        type: string
+  - name: areas
+    label: Areas we cover
+    type: object
+    fields:
+    - name: kicker
+      label: Small label
+      type: string
+    - name: title
+      label: Heading
+      type: string
+    - name: text
+      label: Text under the heading
+      type: text
+    - name: regions
+      label: Regions
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{name}'
+      fields:
+      - name: name
+        label: Region
+        type: string
+        required: true
+      - name: towns
+        label: Towns
+        type: string
+        list: true
+  - name: faq
+    label: Questions (FAQ)
+    type: object
+    fields:
+    - name: kicker
+      label: Small label
+      type: string
+    - name: title
+      label: Heading
+      type: string
+    - name: items
+      label: Questions
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{question}'
+      fields:
+      - name: question
+        label: Question
+        type: string
+        required: true
+      - name: answer
+        label: Answer
+        type: text
+        required: true
+  - name: cta
+    label: Bottom box (next to the quick quote form)
+    type: object
+    fields:
+    - name: title
+      label: Heading
+      type: string
+    - name: text
+      label: Text
+      type: text

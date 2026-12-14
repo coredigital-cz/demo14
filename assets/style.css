@@ -162,3 +162,16 @@ html.calopen{overflow:hidden}
 @media (max-width:640px){.grid4{grid-template-columns:1fr}}
 
 @media (max-width:640px){.sumbar{top:64px}.calmodal{align-items:flex-end;padding:0}.calbox{border-radius:20px 20px 0 0;max-width:none;max-height:86vh}}
+
+/* About us + photo gallery (filled from Pages CMS; hidden until they have content) */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.about.noimg{grid-template-columns:1fr;max-width:760px}
+.about>img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);box-shadow:var(--shadow);background:var(--line)}
+.about p{margin-top:14px}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.gal figure{margin:0}
+.gal a{display:block;border-radius:var(--r);overflow:hidden;background:var(--line)}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .35s}
+.gal a:hover img{transform:scale(1.03)}
+.gal figcaption{margin-top:9px;font-size:.92rem;line-height:1.45;color:var(--muted)}
+@media (max-width:960px){.about{grid-template-columns:1fr;gap:28px}.gal{grid-template-columns:1fr 1fr;gap:14px}}
